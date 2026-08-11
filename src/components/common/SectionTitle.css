@@ -1,0 +1,52 @@
+.section-title {
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.section-title.align-center {
+  align-items: center;
+  text-align: center;
+}
+
+.section-title.align-left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.section-title.align-right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.section-badge {
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.section-heading {
+  font-size: 2.25rem;
+  color: var(--color-text-dark);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.section-subtitle {
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+  max-width: 680px;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    margin-bottom: 2rem;
+  }
+  .section-heading {
+    font-size: 1.75rem;
+  }
+  .section-subtitle {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,34 @@
+.ui-card {
+  background-color: var(--color-bg-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), border-color var(--transition-fast);
+  overflow: hidden;
+}
+
+.ui-card.bordered {
+  border: 1px solid var(--color-border);
+}
+
+.ui-card.hoverable:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: rgba(30, 64, 175, 0.25);
+}
+
+/* Padding variants */
+.ui-card.padding-none {
+  padding: 0;
+}
+
+.ui-card.padding-sm {
+  padding: 1.25rem;
+}
+
+.ui-card.padding-md {
+  padding: 1.75rem;
+}
+
+.ui-card.padding-lg {
+  padding: 2.5rem;
+}

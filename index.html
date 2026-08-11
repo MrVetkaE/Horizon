@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лицей Новых Технологий «Horizon Academy» — Официальный сайт школы</title>
+  <meta name="description" content="Лицей Новых Технологий Horizon Academy — инновационная школа с IT-профилем, STEM-лабораториями, современной инфраструктурой и высокими академическими результатами.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Top Notification Bar -->
+  <div class="top-bar">
+    <div class="top-bar-info">
+      <span><i class="fa-solid fa-bullhorn"></i> Открыт прием заявок на 2026/2027 учебный год!</span>
+      <span><i class="fa-solid fa-phone"></i> Горячая линия приема: +7 (800) 555-35-20</span>
+    </div>
+    <div>
+      <span class="top-bar-badge"><i class="fa-solid fa-star"></i> Топ-10 Лицеев Страны</span>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="logo" data-target-page="home">
+      <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+      <div>
+        <span>HORIZON</span>
+        <span style="display: block; font-size: 0.7rem; font-weight: 600; letter-spacing: 2px; color: var(--accent-blue);">ACADEMY</span>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a class="nav-link active" data-target-page="home"><i class="fa-solid fa-house"></i> Главная</a>
+      <a class="nav-link" data-target-page="about"><i class="fa-solid fa-school"></i> О лицее</a>
+      <a class="nav-link" data-target-page="academics"><i class="fa-solid fa-book-open"></i> Обучение & Расписание</a>
+      <a class="nav-link" data-target-page="admissions"><i class="fa-solid fa-user-plus"></i> Поступление & Контакты</a>
+    </nav>
+
+    <div style="display: flex; align-items: center; gap: 15px;">
+      <button class="nav-cta" data-target-page="admissions"><i class="fa-solid fa-paper-plane"></i> Подать заявку</button>
+      <button class="mobile-toggle" aria-label="Открыть меню"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main id="app-content">
+
+    <!-- =================================================================== -->
+    <!-- PAGE 1: ГЛАВНАЯ (HOME)                                              -->
+    <!-- =================================================================== -->
+    <section id="home" class="page-view active-view">
+      <!-- Hero Section -->
+      <div class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="hero-tag">
+            <i class="fa-solid fa-rocket"></i> Образование Будущего для Нового Поколения
+          </div>
+          <h1>Раскрываем потенциал <span>каждого ученика</span></h1>
+          <p>Инновационный лицей с глубоким изучением информационных технологий, инженерных дисциплин и иностранных языков в атмосфере поддержки и творчества.</p>
+          <div class="hero-btns">
+            <button class="btn-primary" data-target-page="admissions">
+              <i class="fa-solid fa-file-pen"></i> Поступить в лицей
+            </button>
+            <button class="btn-outline" data-target-page="about">
+              <i class="fa-solid fa-circle-play"></i> Узнать больше о нас
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Banner -->
+      <div class="stats-banner">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-trophy"></i></div>
+            <div>
+              <div class="stat-number">99.4%</div>
+              <div class="stat-label">Поступление в ведущие ВУЗы</div>
+            </div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div>
+              <div class="stat-number">18+</div>
+              <div class="stat-label">STEM & IT-лабораторий</div>
+            </div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <div>
+              <div class="stat-number">1 240</div>
+              <div class="stat-label">Талантливых учеников</div>
+            </div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-medal"></i></div>
+            <div>
+              <div class="stat-number">142</div>
+              <div class="stat-label">Победителя олимпиад</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Features Section -->
+      <section class="section">
+        <div class="section-header">
+          <span class="subtitle">Почему Horizon Academy</span>
+          <h2>Современные стандарты школьного образования</h2>
+          <p>Мы объединяем фундаментальные академические знания с развитием навыков 21 века (Soft & Hard Skills).</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+            <h3>IT & AI Профилирование</h3>
+            <p>Изучение Python, C++, веб-разработки и основ искусственного интеллекта уже с 5 класса на оборудовании экспертного уровня.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-language"></i></div>
+            <h3>Билингвальная среда</h3>
+            <p>Интенсивное преподавание английского языка с носителями, подготовка к международным экзаменам IELTS/TOEFL и второй язык на выбор.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <h3>Проектная деятельность</h3>
+            <p>Ученики создают реальные стартапы, научных роботов и мобильные приложения под руководством менторов из IT-индустрии.</p>
+          </div>
+        </div>
+
+        <!-- Visual Showcase Component -->
+        <div class="image-feature">
+          <div class="image-wrapper">
+            <img src="assets/classroom.jpg" alt="STEM Лаборатория Лицея Horizon Academy">
+            <div class="feature-badge"><i class="fa-solid fa-flask"></i> Лаборатория Робототехники и 3D-Печати</div>
+          </div>
+          <div>
+            <span class="subtitle">Инфраструктура нового века</span>
+            <h3 style="font-size: 2rem; margin-bottom: 20px;">Пространство для исследований и открытий</h3>
+            <p style="color: var(--text-muted); margin-bottom: 20px; font-size: 1.05rem;">Каждый кабинет оборудован интерактивными панелями, персональными рабочими станциями и наборами для практических опытов по физике, химии и биологии.</p>
+            <ul style="display: flex; flex-direction: column; gap: 12px; font-weight: 600;">
+              <li><i class="fa-solid fa-circle-check" style="color: var(--accent-emerald);"></i> Мощные мультимедийные компьютерные классы</li>
+              <li><i class="fa-solid fa-circle-check" style="color: var(--accent-emerald);"></i> Собственная астрономическая обсерватория</li>
+              <li><i class="fa-solid fa-circle-check" style="color: var(--accent-emerald);"></i> Медиастудия записи подкастов и видеолекций</li>
+            </ul>
+            <button class="btn-primary" style="margin-top: 30px;" data-target-page="about">
+              Виртуальный тур по лицею <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- News & Upcoming Events -->
+      <section class="section section-bg-light">
+        <div class="section-header">
+          <span class="subtitle">Жизнь лицея</span>
+          <h2>Последние новости и события</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card" style="padding: 0;">
+            <div style="height: 180px; background: url('assets/sports.jpg') center/cover;"></div>
+            <div style="padding: 24px;">
+              <span style="font-size: 0.8rem; color: var(--accent-blue); font-weight: 700;">12 АВГУСТА 2026</span>
+              <h4 style="font-size: 1.15rem; margin: 8px 0;">Победа сборной лицея на Национальном Кубке Робототехники</h4>
+              <p style="font-size: 0.88rem; color: var(--text-muted);">Команда наших старшеклассников заняла 1 место с проектом автономного экологического дрона.</p>
+            </div>
+          </div>
+          <div class="card" style="padding: 0;">
+            <div style="height: 180px; background: url('assets/library.jpg') center/cover;"></div>
+            <div style="padding: 24px;">
+              <span style="font-size: 0.8rem; color: var(--accent-blue); font-weight: 700;">05 АВГУСТА 2026</span>
+              <h4 style="font-size: 1.15rem; margin: 8px 0;">Летний IT-Интенсив: Итоги защиты стартап-проектов</h4>
+              <p style="font-size: 0.88rem; color: var(--text-muted);">Ученики 8-10 классов представили 15 готовых веб-сервисов перед венчурными экспертами.</p>
+            </div>
+          </div>
+          <div class="card" style="padding: 0;">
+            <div style="height: 180px; background: url('assets/hero_building.jpg') center/cover;"></div>
+            <div style="padding: 24px;">
+              <span style="font-size: 0.8rem; color: var(--accent-gold); font-weight: 700;">АНОНС</span>
+              <h4 style="font-size: 1.15rem; margin: 8px 0;">День открытых дверей в Horizon Academy</h4>
+              <p style="font-size: 0.88rem; color: var(--text-muted);">Приглашаем родителей и будущих учеников 25 августа на экскурсию и тестирование.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- PAGE 2: О ШКОЛЕ (ABOUT)                                             -->
+    <!-- =================================================================== -->
+    <section id="about" class="page-view">
+      <div class="section" style="background: var(--primary-900); color: white; border-bottom-left-radius: 40px; border-bottom-right-radius: 40px;">
+        <div class="section-header" style="margin-bottom: 20px;">
+          <span class="subtitle" style="color: var(--accent-gold);">О нашей школе</span>
+          <h1 style="color: white; font-size: 3rem;">История, ценности и лидеры</h1>
+          <p style="color: #94a3b8;">Мы формируем интеллигентное, смелое и академически подготовленное сообщество будущее.</p>
+        </div>
+      </div>
+
+      <!-- History & Mission Grid -->
+      <section class="section">
+        <div class="image-feature">
+          <div>
+            <span class="subtitle">Миссия и философия</span>
+            <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Создаем условия для высоких достижений</h2>
+            <p style="color: var(--text-muted); margin-bottom: 16px;">Лицей Horizon Academy был основан в 2012 году как экспериментальный научно-образовательный центр. За 14 лет мы выросли в признанный флагман технологического образования.</p>
+            <p style="color: var(--text-muted); margin-bottom: 24px;">Наша философия строится на трех столпах: индивидуальная образовательная траектория, практикоориентированность и уважение к личности каждого ребенка.</p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div style="background: white; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                <h4 style="color: var(--accent-blue);"><i class="fa-solid fa-heart"></i> Забота и безопасность</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px;">Психологическое сопровождение, медиаторы и закрытая охраняемая территория 24/7.</p>
+              </div>
+              <div style="background: white; padding: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                <h4 style="color: var(--accent-gold);"><i class="fa-solid fa-lightbulb"></i> Креативность</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 6px;">Свобода выбора факультативов, арт-студии, театр и музыкальный клуб.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="image-wrapper">
+            <img src="assets/library.jpg" alt="Библиотека и медиацентр лицея">
+            <div class="feature-badge"><i class="fa-solid fa-book-reader"></i> Медиатека & Пространство Коворкинга</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Faculty & Leadership Directory -->
+      <section class="section section-bg-light">
+        <div class="section-header">
+          <span class="subtitle">Педагогический состав</span>
+          <h2>Наши учителя и наставники</h2>
+          <p>В лицее работают кандидаты наук, авторы учебников и победители конкурса «Учитель Года».</p>
+        </div>
+
+        <!-- Dynamic Faculty Search Input -->
+        <div class="faculty-search">
+          <i class="fa-solid fa-magnifying-glass faculty-search-icon"></i>
+          <input type="text" id="teacher-search" placeholder="Поиск учителя по имени или предмету (например, Математика, Python)...">
+        </div>
+
+        <div class="grid-3" id="faculty-grid">
+          <div class="teacher-card">
+            <div class="teacher-img" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80');">
+              <span class="teacher-tag">Директор Лицея</span>
+            </div>
+            <div class="teacher-info">
+              <h4>Елена Сергеевна Волкова</h4>
+              <div class="teacher-role">К.п.н., Учитель высшей категории</div>
+              <p>Опыт управления образовательными проектами более 18 лет. Эксперт по внедрению STEM-методик.</p>
+            </div>
+          </div>
+
+          <div class="teacher-card">
+            <div class="teacher-img" style="background-image: url('https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80');">
+              <span class="teacher-tag">Руководитель IT-Кафедры</span>
+            </div>
+            <div class="teacher-info">
+              <h4>Александр Игоревич Морозов</h4>
+              <div class="teacher-role">Старший преподаватель Python & AI</div>
+              <p>Экс-разработчик крупных технологических компаний. Тренер сборной лицея по спортивному программированию.</p>
+            </div>
+          </div>
+
+          <div class="teacher-card">
+            <div class="teacher-img" style="background-image: url('https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=600&q=80');">
+              <span class="teacher-tag">Кафедра Естественных Наук</span>
+            </div>
+            <div class="teacher-info">
+              <h4>Мария Александровна Орлова</h4>
+              <div class="teacher-role">Учитель физики и астрономии</div>
+              <p>Победитель конкурса «Учитель года». Подготовила 28 стобалльников ЕГЭ и призеров Всероссийской олимпиады.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Facilities Infrastructure Showcase -->
+      <section class="section">
+        <div class="section-header">
+          <span class="subtitle">Инфраструктура кампуса</span>
+          <h2>Всё для комфортной учебы и спорта</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card" style="padding: 0;">
+            <img src="assets/sports.jpg" alt="Спортивный комплекс" style="width: 100%; height: 200px; object-fit: cover;">
+            <div style="padding: 24px;">
+              <h4>Спортивный комплекс & Бассейн</h4>
+              <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 8px;">25-метровый бассейн, профессиональный паркетный зал для баскетбола и волейбола, скалодром и тренажерный зал.</p>
+            </div>
+          </div>
+          <div class="card" style="padding: 0;">
+            <img src="assets/classroom.jpg" alt="Технопарк" style="width: 100%; height: 200px; object-fit: cover;">
+            <div style="padding: 24px;">
+              <h4>Школьный Технопарк</h4>
+              <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 8px;">Лаборатории микроэлектроники, станки с ЧПУ, лазерная резка и стажировочные площадки для юных инженеров.</p>
+            </div>
+          </div>
+          <div class="card" style="padding: 0;">
+            <img src="assets/library.jpg" alt="Ресторан и столовая" style="width: 100%; height: 200px; object-fit: cover;">
+            <div style="padding: 24px;">
+              <h4>Здоровое 5-разовое питание</h4>
+              <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 8px;">Собственный шеф-повар, диетическое и гипоаллергенное меню, витаминные бары и уютный обеденный зал.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- PAGE 3: ОБУЧЕНИЕ И РАСПИСАНИЕ (ACADEMICS)                           -->
+    <!-- =================================================================== -->
+    <section id="academics" class="page-view">
+      <div class="section" style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: white; border-bottom-left-radius: 40px; border-bottom-right-radius: 40px;">
+        <div class="section-header" style="margin-bottom: 20px;">
+          <span class="subtitle" style="color: var(--accent-cyan);">Академические программы</span>
+          <h1 style="color: white; font-size: 3rem;">Учебный процесс и расписание</h1>
+          <p style="color: #cbd5e1;">Гибкие профили обучения для успешного старта в лучших университетах мира.</p>
+        </div>
+      </div>
+
+      <!-- Academic Tracks -->
+      <section class="section">
+        <div class="section-header">
+          <span class="subtitle">Профильные направления</span>
+          <h2>Выберите свой путь развития</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card" style="border-top: 4px solid var(--accent-blue);">
+            <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>IT & Artificial Intelligence</h3>
+            <p style="margin-bottom: 16px;">Углубленная математика, алгоритмы, Machine Learning, веб-разработка и кибербезопасность.</p>
+            <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent-blue);">Классы: 8 - 11</span>
+          </div>
+
+          <div class="card" style="border-top: 4px solid var(--accent-gold);">
+            <div class="card-icon" style="color: var(--accent-gold);"><i class="fa-solid fa-gear"></i></div>
+            <h3>Инженерно-Физический</h3>
+            <p style="margin-bottom: 16px;">Прикладная физика, робототехника, 3D-программирование, черчение и сопромат.</p>
+            <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent-gold);">Классы: 7 - 11</span>
+          </div>
+
+          <div class="card" style="border-top: 4px solid var(--accent-emerald);">
+            <div class="card-icon" style="color: var(--accent-emerald);"><i class="fa-solid fa-dna"></i></div>
+            <h3>БиоМед & Биотехнологии</h3>
+            <p style="margin-bottom: 16px;">Органическая химия, генетика, медицинская биофизика и лабораторный практикум.</p>
+            <span style="font-size: 0.85rem; font-weight: 700; color: var(--accent-emerald);">Классы: 8 - 11</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Timetable Module -->
+      <section class="section section-bg-light">
+        <div class="section-header">
+          <span class="subtitle">Интерактивный модуль</span>
+          <h2>Расписание уроков по звеньям</h2>
+          <p>Выберите интересующее звено обучения для просмотра актуальной сетки занятий.</p>
+        </div>
+
+        <div class="schedule-tabs">
+          <button class="tab-btn" data-schedule="primary"><i class="fa-solid fa-child"></i> Начальная школа (1-4 класс)</button>
+          <button class="tab-btn active" data-schedule="middle"><i class="fa-solid fa-user-graduate"></i> Среднее звено (5-8 класс)</button>
+          <button class="tab-btn" data-schedule="senior"><i class="fa-solid fa-laptop-code"></i> Старший IT-Лицей (9-11 класс)</button>
+        </div>
+
+        <div class="timetable-card" style="max-width: 1000px; margin: 0 auto;">
+          <div style="overflow-x: auto;">
+            <table class="timetable-table">
+              <thead>
+                <tr>
+                  <th>Время</th>
+                  <th>Понедельник</th>
+                  <th>Вторник</th>
+                  <th>Среда</th>
+                  <th>Четверг</th>
+                  <th>Пятница</th>
+                </tr>
+              </thead>
+              <tbody id="timetable-tbody">
+                <!-- Dynamically populated by script.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Clubs & Extra-Curriculars -->
+      <section class="section">
+        <div class="section-header">
+          <span class="subtitle">Внеурочная жизнь</span>
+          <h2>Кружки, секции и студии</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h4 style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;"><i class="fa-solid fa-gamepad" style="color: var(--accent-blue);"></i> Киберспорт & GameDev</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">Разработка 3D-игр на Unreal Engine и участие в школьных турнирах по стратегии.</p>
+          </div>
+          <div class="card">
+            <h4 style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;"><i class="fa-solid fa-basketball" style="color: var(--accent-gold);"></i> Спортивная Академия</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">Секции баскетбола, плавания, настольного тенниса и шахматный клуб имени Каспарова.</p>
+          </div>
+          <div class="card">
+            <h4 style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;"><i class="fa-solid fa-masks-theater" style="color: #ec4899;"></i> Театральная Студия</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted);">Постановка спектаклей на английском и русском языках, ораторское мастерство.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+
+    <!-- =================================================================== -->
+    <!-- PAGE 4: ПОСТУПЛЕНИЕ И КОНТАКТЫ (ADMISSIONS)                         -->
+    <!-- =================================================================== -->
+    <section id="admissions" class="page-view">
+      <div class="section" style="background: var(--grad-accent); color: white; border-bottom-left-radius: 40px; border-bottom-right-radius: 40px;">
+        <div class="section-header" style="margin-bottom: 20px;">
+          <span class="subtitle" style="color: #fef08a;">Приемная кампания 2026</span>
+          <h1 style="color: white; font-size: 3rem;">Поступление в Horizon Academy</h1>
+          <p style="color: #e0f2fe;">Подайте онлайн-заявку прямо сейчас и пройдите удобный этап тестирования.</p>
+        </div>
+      </div>
+
+      <!-- Admission Steps Flowchart -->
+      <section class="section">
+        <div class="section-header">
+          <span class="subtitle">4 простых шага</span>
+          <h2>Как стать учеником лицея</h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card" style="text-align: center;">
+            <div style="width: 50px; height: 50px; background: var(--accent-blue); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.3rem; margin: 0 auto 16px auto;">1</div>
+            <h4>Заявка на сайте</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 8px;">Заполните короткую анкету родителя и укажите целевой класс обучения.</p>
+          </div>
+          <div class="card" style="text-align: center;">
+            <div style="width: 50px; height: 50px; background: var(--accent-cyan); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.3rem; margin: 0 auto 16px auto;">2</div>
+            <h4>Тестирование</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 8px;">Комплексный тест по математике, логике и английскому языку.</p>
+          </div>
+          <div class="card" style="text-align: center;">
+            <div style="width: 50px; height: 50px; background: var(--accent-gold); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.3rem; margin: 0 auto 16px auto;">3</div>
+            <h4>Собеседование</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 8px;">Встреча психолога и академического директора с ребенком и родителями.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Application Form Section -->
+      <section class="section section-bg-light">
+        <div class="section-header">
+          <span class="subtitle">Онлайн-регистрация</span>
+          <h2>Форма подачи заявки абитуриента</h2>
+        </div>
+
+        <div class="form-card">
+          <form id="admission-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="student-name"><i class="fa-solid fa-user"></i> ФИО Ученика *</label>
+                <input type="text" id="student-name" class="form-control" placeholder="Иванов Михаил Алексеевич" required>
+              </div>
+              <div class="form-group">
+                <label for="target-grade"><i class="fa-solid fa-graduation-cap"></i> Класс для поступления *</label>
+                <select id="target-grade" class="form-control" required>
+                  <option value="">Выберите класс...</option>
+                  <option value="1 класс">1 класс (Начальная школа)</option>
+                  <option value="5 класс (STEM)">5 класс (STEM-профиль)</option>
+                  <option value="8 класс (IT)">8 класс (IT & AI профиль)</option>
+                  <option value="10 класс (Инженерный)">10 класс (Инженерный профиль)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="parent-name"><i class="fa-solid fa-user-tie"></i> ФИО Родителя / Опекуна *</label>
+                <input type="text" id="parent-name" class="form-control" placeholder="Иванова Ольга Владимировна" required>
+              </div>
+              <div class="form-group">
+                <label for="parent-phone"><i class="fa-solid fa-phone"></i> Телефон для связи *</label>
+                <input type="tel" id="parent-phone" class="form-control" placeholder="+7 (999) 000-00-00" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="parent-email"><i class="fa-solid fa-envelope"></i> Электронная почта</label>
+              <input type="email" id="parent-email" class="form-control" placeholder="example@mail.ru">
+            </div>
+
+            <div class="form-group">
+              <label for="telegram-username"><i class="fa-brands fa-telegram"></i> Telegram для связи</label>
+              <input type="text" id="telegram-username" class="form-control" placeholder="@username">
+            </div>
+
+            <div class="form-group">
+              <label for="comments"><i class="fa-solid fa-comment-dots"></i> Дополнительные пожелания / увлечения ребенка</label>
+              <textarea id="comments" class="form-control" rows="3" placeholder="Увлечения робототехникой, победы в школьных олимпиадах..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; font-size: 1.1rem; padding: 16px;">
+              <i class="fa-solid fa-paper-plane"></i> Отправить заявку на поступление
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="section">
+        <div class="section-header">
+          <span class="subtitle">Ответы на вопросы</span>
+          <h2>Часто задаваемые вопросы (FAQ)</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item active">
+            <div class="faq-header">
+              <span>Каковы условия приема в 1-й класс?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-body">
+              Прием в 1-й класс осуществляется по результатам игрового психологического собеседования на готовность к обучению. Специальной академической подготовки не требуется.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>Есть ли стипендии и гранты на бесплатное обучение?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-body">
+              Да! Победителям и призерам Всероссийской олимпиады школьников предоставляются 100% гранты на бесплатное обучение на весь период старшей школы.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <span>Организован ли школьный трансфер (автобусы)?</span>
+              <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </div>
+            <div class="faq-body">
+              Лицей располагает собственным парком из 8 комфортабельных автобусов Mercedes-Benz с сопровождением воспитателя по основным районам города.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contacts & Location Map Section -->
+      <section class="section section-bg-light">
+        <div class="section-header">
+          <span class="subtitle">Как нас найти</span>
+          <h2>Контакты и приемная комиссия</h2>
+        </div>
+
+        <div class="image-feature" style="margin-top: 0;">
+          <div style="background: white; padding: 36px; border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
+            <h3 style="margin-bottom: 20px;"><i class="fa-solid fa-building-columns" style="color: var(--accent-blue);"></i> Адрес и Режим работы</h3>
+
+            <p style="margin-bottom: 16px; display: flex; gap: 12px; align-items: center; font-size: 1rem;">
+              <i class="fa-solid fa-location-dot" style="color: var(--accent-blue); font-size: 1.2rem;"></i>
+              г. Москва, Университетский проспект, д. 42, корп. 1
+            </p>
+
+            <p style="margin-bottom: 16px; display: flex; gap: 12px; align-items: center; font-size: 1rem;">
+              <i class="fa-solid fa-clock" style="color: var(--accent-gold); font-size: 1.2rem;"></i>
+              Пн – Пт: 08:00 – 19:00 | Сб: 09:00 – 15:00
+            </p>
+
+            <p style="margin-bottom: 16px; display: flex; gap: 12px; align-items: center; font-size: 1rem;">
+              <i class="fa-solid fa-phone" style="color: var(--accent-emerald); font-size: 1.2rem;"></i>
+              +7 (495) 789-34-56 (Приемная комиссия)
+            </p>
+
+            <p style="margin-bottom: 24px; display: flex; gap: 12px; align-items: center; font-size: 1rem;">
+              <i class="fa-solid fa-envelope" style="color: var(--accent-cyan); font-size: 1.2rem;"></i>
+              admissions@horizon-academy.ru
+            </p>
+
+            <div style="display: flex; gap: 12px;">
+              <a href="#" style="width: 40px; height: 40px; background: #e0e7ff; color: #3730a3; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem;"><i class="fa-brands fa-telegram"></i></a>
+              <a href="#" style="width: 40px; height: 40px; background: #dbeafe; color: #1e40af; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem;"><i class="fa-brands fa-vk"></i></a>
+              <a href="#" style="width: 40px; height: 40px; background: #fee2e2; color: #991b1b; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem;"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="image-wrapper" style="height: 380px;">
+            <img src="assets/hero_building.jpg" alt="Здание Лицея Horizon Academy" style="height: 100%;">
+            <div class="feature-badge"><i class="fa-solid fa-map-location-dot"></i> Кампус на Университетском Проспекте</div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+  </main>
+
+  <!-- Success Confirmation Modal -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-card">
+      <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h2>Заявка принята!</h2>
+      <p id="modal-detail-text" style="color: var(--text-muted); margin: 16px 0 24px 0; font-size: 0.95rem;">
+        Спасибо! Ваша заявка успешно отправлена в приемную комиссию.
+      </p>
+      <button class="btn-primary" id="modal-close-btn" style="width: 100%; justify-content: center;">
+        Отлично
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer Component -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="color: white;">
+          <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div>
+            <span>HORIZON</span>
+            <span style="display: block; font-size: 0.7rem; font-weight: 600; letter-spacing: 2px; color: #60a5fa;">ACADEMY</span>
+          </div>
+        </div>
+        <p>Лицей Новых Технологий «Horizon Academy» — раскрываем индивидуальные таланты каждого ребенка в современной академической среде.</p>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Навигация</h4>
+        <ul class="footer-links">
+          <li><a data-target-page="home">Главная страница</a></li>
+          <li><a data-target-page="about">О лицее и педагоги</a></li>
+          <li><a data-target-page="academics">Программы и Расписание</a></li>
+          <li><a data-target-page="admissions">Поступление и Контакты</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Профили</h4>
+        <ul class="footer-links">
+          <li><a data-target-page="academics">IT & Искусственный Интеллект</a></li>
+          <li><a data-target-page="academics">Инженерно-Физический</a></li>
+          <li><a data-target-page="academics">БиоТехнологии</a></li>
+          <li><a data-target-page="academics">Начальная школа</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4 class="footer-title">Приемная комиссия</h4>
+        <p><i class="fa-solid fa-phone" style="color: var(--accent-cyan);"></i> +7 (800) 555-35-20</p>
+        <p><i class="fa-solid fa-envelope" style="color: var(--accent-gold);"></i> info@horizon-academy.ru</p>
+        <p><i class="fa-solid fa-location-dot" style="color: var(--accent-emerald);"></i> г. Москва, Университетский пр-т, 42</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 Лицей Новых Технологий «Horizon Academy». Все права защищены.</div>
+      <div style="display: flex; gap: 20px;">
+        <a href="#" style="color: #64748b;">Политика конфиденциальности</a>
+        <a href="#" style="color: #64748b;">Лицензия на образовательную деятельность №78492</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

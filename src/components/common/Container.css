@@ -1,0 +1,26 @@
+.app-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.app-container.size-normal {
+  max-width: var(--container-max-width);
+}
+
+.app-container.size-narrow {
+  max-width: 960px;
+}
+
+.app-container.size-wide {
+  max-width: 1440px;
+}
+
+@media (max-width: 640px) {
+  .app-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
